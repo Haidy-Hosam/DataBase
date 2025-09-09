@@ -1,0 +1,36 @@
+.ribbon {
+  position: absolute;
+  top: 10px;
+  left: -10px;
+  background: #ce1b86;
+  color: #fff;
+  padding: 5px 15px;
+  font-weight: bold;
+  transform: rotate(-15deg);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.row {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 40px;
+}
+
+.card-img-top {
+  width: 200px;      /* عرض الصورة */
+  height: 200px;     /* ارتفاع الصورة */
+  object-fit: cover; /* يظبط الصورة جوه الفريم */
+  border-radius: 50%; /* يخليها دايرة */
+  margin: 20px auto; /* يخليها في النص */
+  display: block;    /* يخليها بلوك */
+}
+
+.card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-radius: 15px; 
+}
+
+.card:hover {
+  transform: translateY(-10px); 
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2); 
+}

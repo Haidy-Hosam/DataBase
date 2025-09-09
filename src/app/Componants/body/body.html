@@ -1,0 +1,30 @@
+<div class="row row-cols-2 row-cols-md-3 g-2" m-50  px-4>
+    @for(user of list_of_users ; track $index){
+       <div class="col">
+            <div class="card h-100 position-relative w-80 mx-auto">
+                <img [src]="user.image" class="card-img-top rounded-circle" alt={{user.id}}>
+                <div class="card-body text-center">
+                    <h5 class="card-text"
+                        [ngStyle]="{
+                        'background-color': user.role === 'admin' ? 'red' :
+                                            user.role === 'moderator' ? 'yellow' :
+                                            user.role === 'user' ? 'green' : 'transparent'
+                                    }"> {{user.firstName}}
+                    </h5>
+                    <p class="card-email">{{user.email}}</p>
+                    <p class="card-email">{{user.phone}}</p>
+                    <p class="card-email">{{user.birthDate}}</p>
+                    @if(user.gender == 'female'){
+                        <span class="ribbon">★ Fimale </span>
+                    }@else{
+                  <span class="badge bg-warning text-dark position-absolute top-0 start-0 m-2 px-3 py-2 rounded-pill">
+                        {{user.gender}}
+                    </span>
+                    }
+                </div>
+            </div>
+       </div> 
+    }
+</div>
+
+<div>
